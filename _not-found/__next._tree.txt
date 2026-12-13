@@ -1,0 +1,5 @@
+:HL["/kunimiz-app/_next/static/chunks/1dekxy8j03h6p.css","style"]
+:HL["/kunimiz-app/_next/static/chunks/0d_psoph4r6y_.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"Vd5jabVWeInH2doca6oUO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

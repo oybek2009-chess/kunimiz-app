@@ -1,0 +1,18 @@
+Kunimiz
+Copyright (c) 2026 @x3_stone. All rights reserved.
+
+The design, source code, texts, task sets and other materials of this
+application belong to the author. Copying, modifying, selling or
+distributing this application or any part of it, or publishing it under
+another name, without the author's written permission is prohibited.
+Personal use of the hosted application is free.
+
+Third-party components keep their own licences:
+- Phosphor Icons: MIT License
+- Inter, Cormorant Garamond fonts: SIL Open Font License 1.1
+- Next.js, React: MIT License
+
+Contact:
+  Telegram: https://t.me/x3_stone
+  Phone:    +998 93 283 81 33
+  Email:    pb8074485@gmail.com
